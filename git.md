@@ -13,7 +13,7 @@
  * .git/config 에 upstream 추가
 
 ```
-[branch "upstream"]
+[remote "upstream"]
 url = git@github.com:juliakorea/doc.git
 fetch = +refs/heads/*:refs/remotes/upstream/*
 ```
