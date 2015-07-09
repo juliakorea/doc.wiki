@@ -50,7 +50,7 @@ git rebase upstream/master
 git rebase -i HEAD~2
 ```
 
- * 
+
 ## 쉘에 작업 브랜치 표시하기 (.profile 등에 추가)
 
 ```bash
