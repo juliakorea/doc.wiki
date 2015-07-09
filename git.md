@@ -4,11 +4,13 @@
 
  포크한 USER를 기준으로
 
+
     ~/work$ git clone git@github.com:USER/doc.git
     ~/work$ cd doc
     ~/work/doc master$
 
  * .git/config 에 upstream 추가
+
 
     [branch "upstream"]
     url = git@github.com:juliakorea/doc.git
@@ -17,6 +19,7 @@
 ## 번역 브랜치 만들기
 
  * getting-started 번역 예
+
 
     ~/work/doc master$ git checkout -b getting-started
     Switched to a new branch 'getting-started'
