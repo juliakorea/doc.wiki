@@ -30,13 +30,18 @@ Switched to a new branch 'getting-started'
 ~/work/doc master$ cp ../julia/doc/manual/getting-started.rst src/julia/doc/manual/getting-started.rst.txt
 ```
 
-  getting-started.rst.txt 는 각 라인의 시작에 다음을 추가 ( https://raw.githubusercontent.com/juliakorea/doc/master/src/julia/doc/manual/introduction.rst.txt 참고 )
-
+ * getting-started.rst.txt 는 각 라인의 시작에 다음을 추가 ( https://raw.githubusercontent.com/juliakorea/doc/master/src/julia/doc/manual/introduction.rst.txt 참고 )
 ```
 ++ 번역함
 -- 영어 원문
 == 변화없음
 ```
+
+ * src/julia/doc/manual/getting-started.rst.txt 파일에 번역을 하면 된다
+
+ * scripts/settings.jl에 manual/getting-started.rst 추가 
+
+ * ./update.sh
 
 ## git 명령어 모음 I
 ```shell
