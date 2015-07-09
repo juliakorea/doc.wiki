@@ -51,10 +51,16 @@ git fetch upstream
 # 현재 브랜치에 적용
 git rebase upstream/master
 
-# origin에 추가
+# 파일 추가
+git add .
+
+# 커밋
+git commit -m "getting started 번역"
+
+# origin에 푸쉬
 git push origin getting-started
 
-# origin에 추가 (강제)
+# origin에 푸쉬 (강제)
 git push origin getting-started --force
 
 ```
