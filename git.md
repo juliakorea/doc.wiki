@@ -1,6 +1,6 @@
 ## git 도우미
 
- * 우측 상단에 있는 Fork를 합니다
+ * 우측 상단에 있는 Fork를 합니다. (origin)
 
  포크한 USER를 기준으로
 
@@ -38,7 +38,7 @@ Switched to a new branch 'getting-started'
 == 변화없음
 ```
 
-## git 명령어 모음
+## git 명령어 모음 I
 ```
 # upstream 갱신
 git fetch upstream
@@ -46,6 +46,16 @@ git fetch upstream
 # 현재 브랜치에 적용
 git rebase upstream/master
 
+# origin에 추가
+git push origin getting-started
+
+# origin에 추가 (강제)
+git push origin getting-started --force
+
+```
+
+## git 명령어 모음 II
+```shell
 # 최근 두개 커밋 합치기
 git rebase -i HEAD~2
 ```
