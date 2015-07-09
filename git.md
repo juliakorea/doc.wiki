@@ -10,7 +10,7 @@
 ~/work/doc master$ cat .git/config
 ```
 
- * .git/config 에 upstream 추가
+ * .git/config 에 upstream(메인 리파지터리) 추가
 
 ```
 [remote "upstream"]
@@ -38,6 +38,19 @@ Switched to a new branch 'getting-started'
 == 변화없음
 ```
 
+## git 명령어 모음
+```
+# upstream 갱신
+git fetch upstream
+
+# 현재 브랜치에 적용
+git rebase upstream/master
+
+# 최근 두개 커밋 합치기
+git rebase -i HEAD~2
+```
+
+ * 
 ## 쉘에 작업 브랜치 표시하기 (.profile 등에 추가)
 
 ```bash
