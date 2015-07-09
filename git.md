@@ -39,7 +39,7 @@ Switched to a new branch 'getting-started'
 ```
 
 ## git 명령어 모음 I
-```
+```shell
 # upstream 갱신
 git fetch upstream
 
