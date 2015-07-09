@@ -14,8 +14,8 @@
 
 ```
 [remote "upstream"]
-url = git@github.com:juliakorea/doc.git
-fetch = +refs/heads/*:refs/remotes/upstream/*
+	url = git@github.com:juliakorea/doc.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*
 ```
 
 ## 번역 브랜치 만들기
