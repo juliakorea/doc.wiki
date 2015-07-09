@@ -30,7 +30,7 @@ Switched to a new branch 'getting-started'
 ~/work/doc master$ cp ../julia/doc/manual/getting-started.rst src/julia/doc/manual/getting-started.rst.txt
 ```
 
-  getting-started.rst.txt 는 각 라인의 시작에 다음을 추가 ( https://github.com/juliakorea/doc/blob/master/src/julia/doc/manual/introduction.rst.txt 참고 )
+  getting-started.rst.txt 는 각 라인의 시작에 다음을 추가 ( https://raw.githubusercontent.com/juliakorea/doc/master/src/julia/doc/manual/introduction.rst.txt 참고 )
 
 ```
 ++ 번역함
