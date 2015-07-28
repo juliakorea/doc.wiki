@@ -109,6 +109,9 @@ branch_color () {
    fi
    echo -ne $color
 }
+
+
+export PS1='\w\[$(branch_color)\]$(parse_git_branch)\[${c_sgr0}\]\$ '
 ```
 
 
