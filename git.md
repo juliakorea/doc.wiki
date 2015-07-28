@@ -74,6 +74,9 @@ git commit --amend
 
 # 최근 두개 커밋 합치기
 git rebase -i HEAD~2
+
+# 최근 로그
+git log -p
 ```
 
 
