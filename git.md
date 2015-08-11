@@ -98,8 +98,12 @@ Build finished. The HTML pages are in _build/html.
 cp -r _build/html/* ../../juliakorea.github.io/latest/
 ```
 
-juliakorea.github.io/latest/ 디렉토리에 HTML 파일들이 생성됩니다
+ juliakorea.github.io/latest/ 디렉토리에 HTML 파일들이 생성됩니다
+ 라이브러리를 매번 다운로드하지 않으려면
 
+```shell
+~/work/doc/build master$ make f
+```
 
 ## git 명령어 모음 I
 ```shell
