@@ -75,10 +75,10 @@ generated build/phdthesis/chap6.tex
 
 ```shell
 ~/work$ ls
-phdthesis/
+doc/
 julia/
 juliakorea.github.io/ 
-doc/
+phdthesis/
 ```
 
  * pandoc 필요 http://pandoc.org/
