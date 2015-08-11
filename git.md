@@ -41,7 +41,65 @@ Switched to a new branch 'getting-started'
 
  * scripts/settings.jl에 manual/getting-started.rst 추가 
 
- * ./update.sh
+ * 업데이트
+``` shell
+~/work/doc master$ ./update.sh
+../julia/doc/index.rst: ok
+../julia/doc/manual/introduction.rst: ok
+../julia/doc/manual/getting-started.rst: ok
+../julia/doc/manual/variables.rst: ok
+../phdthesis/chap6.tex: ok
+generated build/index.rst
+generated build/manual/introduction.rst
+generated build/manual/getting-started.rst
+generated build/manual/variables.rst
+generated build/phdthesis/chap6.tex
+```
+
+# html 생성하기
+
+작업 디렉토리가 아래와 같이 있습니다
+
+ * doc
+  - https://github.com/juliakorea/doc
+  - git@github.com:juliakorea/doc.git
+ * juliakorea.github.io
+  - https://github.com/juliakorea/juliakorea.github.io
+  - git@github.com:juliakorea/juliakorea.github.io.git
+ * julia
+  - https://github.com/JuliaLang/julia
+  - git@github.com:JuliaLang/julia.git
+ * phdthesis
+  - https://github.com/JeffBezanson/phdthesis
+  - git@github.com:JeffBezanson/phdthesis.git
+
+```shell
+~/work$ ls
+phdthesis/
+julia/
+juliakorea.github.io/ 
+doc/
+```
+
+ * pandoc 필요 http://pandoc.org/
+
+```shell
+~/work/doc master$ ./update.sh
+rst, tex 생성
+
+~/work/doc master$ cd build
+
+~/work/doc/build master$ make
+touch -c /Users/wookyoung/work/doc/deps/julia-env/bin/activate
+pip3 install sphinx==1.2.3 \
+	&& pip3 install -r requirements.txt
+...
+Build finished. The HTML pages are in _build/html.
+cp -r _build/html/* ../../juliakorea.github.io/latest/
+```
+
+juliakorea.github.io/latest/ 디렉토리에 HTML 파일들이 생성됩니다
+
 
 ## git 명령어 모음 I
 ```shell
