@@ -69,19 +69,14 @@ generated build/phdthesis/chap6.tex
  * julia
   - https://github.com/JuliaLang/julia
   - git@github.com:JuliaLang/julia.git
- * phdthesis
-  - https://github.com/JeffBezanson/phdthesis
-  - git@github.com:JeffBezanson/phdthesis.git
 
 ```shell
 ~/work$ ls
 doc/
 julia/
 juliakorea.github.io/ 
-phdthesis/
 ```
 
- * pandoc 필요 http://pandoc.org/
 
 ```shell
 ~/work/doc master$ ./update.sh
@@ -99,11 +94,6 @@ cp -r _build/html/* ../../juliakorea.github.io/latest/
 ```
 
  juliakorea.github.io/latest/ 디렉토리에 HTML 파일들이 생성됩니다
-
- 라이브러리를 매번 다운로드하지 않으려면
-
-```shell
-~/work/doc/build master$ make f
 ```
 
 ## git 명령어 모음 I
