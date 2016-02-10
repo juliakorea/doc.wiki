@@ -79,15 +79,28 @@ juliakorea.github.io/
 
 
 ```shell
+# julia의 doc 디렉토리에서 도구 받기
+$ cd ~/work/julia/doc
+
+~/work/julia/doc $ make
+/Applications/Xcode.app/Contents/Developer/usr/bin/make -C ./../deps install-virtualenv
+"/usr/local/bin/python" /Users/wookyoung/head/julia/deps/srccache/virtualenv-1.11.6/virtualenv.py build/julia-env
+New python executable in build/julia-env/bin/python2.7
+Also creating executable in build/julia-env/bin/python
+...
+```
+
+``` shell
+$ cd ~/work/doc
+
 ~/work/doc master$ ./update.sh
 rst, tex 생성
 
 ~/work/doc master$ cd build
 
 ~/work/doc/build master$ make
-touch -c /Users/wookyoung/work/doc/deps/julia-env/bin/activate
-pip3 install sphinx==1.2.3 \
-	&& pip3 install -r requirements.txt
+. /Users/wookyoung/head/julia/doc/../deps/build/julia-env/bin/activate && sphinx-build -b html -d ./_build/doctrees   /Users/wookyoung/head/doc/build ./_build/html
+Running Sphinx v1.3.1
 ...
 Build finished. The HTML pages are in _build/html.
 cp -r _build/html/* ../../juliakorea.github.io/latest/
