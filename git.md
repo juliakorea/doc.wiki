@@ -81,7 +81,7 @@ juliakorea.github.io/
 $ cd ~/work/doc
 
 ~/work/doc master$ ./update.sh
-rst, tex 생성
+rst 생성
 
 ~/work/doc master$ cd build
 
