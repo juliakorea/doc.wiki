@@ -77,19 +77,6 @@ julia/
 juliakorea.github.io/ 
 ```
 
-
-```shell
-# julia의 doc 디렉토리에서 도구 받기
-$ cd ~/work/julia/doc
-
-~/work/julia/doc $ make
-/Applications/Xcode.app/Contents/Developer/usr/bin/make -C ./../deps install-virtualenv
-"/usr/local/bin/python" /Users/wookyoung/head/julia/deps/srccache/virtualenv-1.11.6/virtualenv.py build/julia-env
-New python executable in build/julia-env/bin/python2.7
-Also creating executable in build/julia-env/bin/python
-...
-```
-
 ``` shell
 $ cd ~/work/doc
 
