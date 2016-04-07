@@ -94,9 +94,9 @@ cp -r _build/html/* ../../juliakorea.github.io/latest/
 ```
 
  juliakorea.github.io/latest/ 디렉토리에 HTML 파일들이 생성됩니다
-```
 
 ## git 명령어 모음 I
+
 ```shell
 # upstream 갱신
 git fetch upstream master
@@ -123,7 +123,6 @@ git push origin getting-started --force
 ## git 명령어 모음 II
 
 ```shell
-
 # 이어서 커밋
 git commit --amend
 
