@@ -121,7 +121,9 @@ git push origin getting-started --force
  * https://github.com/juliakorea/doc 에 풀 리퀘스트 보냄
 
 ## git 명령어 모음 II
+
 ```shell
+
 # 이어서 커밋
 git commit --amend
 
