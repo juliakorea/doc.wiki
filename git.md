@@ -99,7 +99,7 @@ cp -r _build/html/* ../../juliakorea.github.io/latest/
 ## git 명령어 모음 I
 ```shell
 # upstream 갱신
-git fetch upstream
+git fetch upstream master
 
 # 현재 브랜치에 적용
 git rebase upstream/master
